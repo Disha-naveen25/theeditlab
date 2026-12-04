@@ -1,0 +1,295 @@
+
+/* =========================================
+   THEEDITLAB — RESPONSIVE DESIGN
+   ========================================= */
+
+/* TABLETS */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: clamp(4rem, 10vw, 8rem);
+  }
+
+  .intro-section,
+  .services-section,
+  .work-section,
+  .contact-section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .video-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-heading h2,
+  .work-header h2 {
+    font-size: clamp(4rem, 9vw, 7rem);
+  }
+}
+
+/* MOBILE NAVIGATION */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 6%;
+    position: relative;
+    z-index: 100;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: transparent;
+    border: 1px solid rgba(245, 241, 233, 0.35);
+    color: #f5f1e9;
+    padding: 10px 15px;
+    font-family: inherit;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 30px 6%;
+    background: #0b0b0b;
+    border-top: 1px solid rgba(245, 241, 233, 0.12);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .nav-links.nav-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 85vh;
+    padding: 100px 6% 50px;
+  }
+
+  .hero-title {
+    font-size: clamp(3.5rem, 13vw, 6rem);
+    line-height: 0.95;
+  }
+
+  .hero-description {
+    max-width: 90%;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .hero-bottom {
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 9px;
+  }
+
+  .showreel-section {
+    padding: 65px 6%;
+  }
+
+  .showreel-heading {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .showreel-frame {
+    width: 100%;
+  }
+
+  .showreel-bottom {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .intro-section,
+  .services-section,
+  .work-section,
+  .contact-section {
+    padding: 75px 6%;
+  }
+
+  .intro-section h2,
+  .services-heading h2,
+  .work-header h2,
+  .contact-section h2 {
+    font-size: clamp(3.5rem, 12vw, 6rem);
+    line-height: 0.98;
+  }
+
+  .intro-bottom {
+    gap: 25px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .intro-bottom p {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .services-heading {
+    margin-bottom: 45px;
+  }
+
+  .service-item {
+    gap: 15px;
+    padding: 22px 0;
+  }
+
+  .service-item h3 {
+    font-size: clamp(1.4rem, 5vw, 2rem);
+  }
+
+  .service-item p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .work-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .work-intro {
+    max-width: 100%;
+  }
+
+  .video-category {
+    margin-top: 45px;
+  }
+
+  .video-category-heading {
+    gap: 15px;
+  }
+
+  .video-category-heading h3 {
+    font-size: clamp(1.7rem, 6vw, 2.5rem);
+  }
+
+  .video-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .portfolio-video-frame {
+    width: 100%;
+  }
+
+  .portfolio-video {
+    width: 100%;
+  }
+
+  .contact-description {
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .contact-links {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .footer {
+    padding: 35px 6%;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .footer p,
+  .footer span {
+    font-size: 9px;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 480px) {
+  .logo,
+  .footer-logo {
+    font-size: 20px;
+  }
+
+  .hero {
+    min-height: 78vh;
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 13vw, 4.5rem);
+  }
+
+  .hero-kicker {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .video-card-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .video-category-heading {
+    align-items: flex-start;
+  }
+
+  .video-category-number {
+    font-size: 10px;
+  }
+
+  .video-filename {
+    font-size: 9px;
+  }
+
+  .showreel-heading span {
+    font-size: 10px;
+  }
+
+  .showreel-bottom {
+    font-size: 9px;
+  }
+
+  .service-number {
+    font-size: 10px;
+  }
+
+  .service-arrow {
+    font-size: 18px;
+  }
+
+  .contact-section h2 {
+    font-size: clamp(2.8rem, 12vw, 4rem);
+  }
+}
+
+/* EXTRA SMALL PHONES */
+@media (max-width: 360px) {
+  .hero-title {
+    font-size: 2.7rem;
+  }
+
+  .intro-section h2,
+  .services-heading h2,
+  .work-header h2 {
+    font-size: 3rem;
+  }
+
+  .contact-section h2 {
+    font-size: 2.6rem;
+  }
+}
